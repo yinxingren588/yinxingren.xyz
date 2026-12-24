@@ -1,0 +1,12 @@
+/*.zip
+/preview/
+/src/qa/
+/node_modules/
+/src/node_modules/
+/dist/
+.env
+.env.*
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store

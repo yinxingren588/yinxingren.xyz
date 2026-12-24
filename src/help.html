@@ -1,0 +1,102 @@
+<div class="hc">
+  <section class="hc-top" aria-labelledby="hc-title">
+    <svg class="hc-trail" viewBox="0 0 290 155" fill="none" aria-hidden="true">
+      <path d="M-6 145C98 169 173 41 108 57C43 73 142 190 236 40" stroke="#76a7f2" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 10"/>
+      <path fill="#ffbb46" d="M194 19L273 4L232 64L228 38Z"/>
+      <path fill="#e88a26" d="M273 4L228 38L232 64L242 45Z"/>
+      <path fill="#ffce69" d="M273 4L235 40L261 55Z"/>
+    </svg>
+    <div class="wrap">
+      <h1 id="hc-title">有什么可以帮你？</h1>
+      <div class="hc-search" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+        <input id="hc-query" type="search" autocomplete="off" aria-label="搜索使用帮助" placeholder="搜索问题，例如「流量什么时候重置」">
+      </div>
+      <div class="hc-hot">热门搜索<button type="button">客户端</button><button type="button">流量重置</button><button type="button">优惠码</button><button type="button">积分</button></div>
+    </div>
+  </section>
+
+  <div class="hc-layout wrap">
+    <aside>
+      <nav aria-label="帮助目录">
+        <a href="#guide" aria-current="location">新手指南</a>
+        <a href="#faq">订阅与流量</a>
+        <a href="#client">客户端与设备</a>
+        <a href="#network">线路与节点</a>
+        <a href="#apps">影音与 AI</a>
+        <a href="#bonus">优惠与积分</a>
+        <a href="#support">账号与售后</a>
+      </nav>
+      <a class="hc-contact" href="{{tg}}" rel="noopener noreferrer" target="_blank">前往 Telegram 官方群 <span aria-hidden="true">↗</span></a>
+    </aside>
+    <div class="hc-content">
+      <div class="hc-result" hidden>
+        <p role="status" aria-live="polite"><span></span><a href="{{support}}" target="_blank" rel="noopener noreferrer" hidden>联系官方客服 ↗</a></p><button type="button">清除搜索</button>
+      </div>
+      <section id="guide">
+        <h2>新手指南</h2>
+        <div class="hc-manual">
+          <div class="hc-platform" role="group" aria-label="选择设备系统">
+            {{platforms}}
+          </div>
+          <ol>
+            <li>登录<a href="{{console}}" target="_blank" rel="noopener noreferrer">会员控制台 ↗</a>，确认套餐已生效且有剩余流量。</li>
+            <li>下载并安装对应系统的客户端。<div class="hc-options" aria-live="polite">{{downloads}}</div></li>
+            <li>按客户端提示登录或载入订阅，选择附近的节点连接。打开常用网页，检查是否能正常访问。</li>
+          </ol>
+          <p>已有常用客户端？隐形人支持所有第三方代理客户端和软路由。你可以跳过下载步骤，直接在现有客户端中导入订阅。</p>
+        </div>
+      </section>
+      <section id="faq">
+        <h2>订阅与流量</h2>
+        <details><summary>第一次订阅，怎么选套餐？</summary><p>日常浏览和偶尔查资料，可以先看每 30 天 80 GB 的星耀风暴。常开视频会议或看剧，可比较每月 144 GB 的白银纪元和 360 GB 的黄金序列。建议参考设备上月的实际用量，再<a href="plans.html">对比全部套餐</a>。</p></details>
+        <details><summary>周期套餐的流量什么时候重置？</summary><p>流量重置日按购买日期计算，并非统一在每月 1 日。星耀风暴从购买日起每 30 天刷新一次，其他套餐的下次重置时间请查看会员平台。</p></details>
+        <details><summary>年付星耀风暴可以一次用完一年的流量吗？</summary><p>星耀风暴按年付费，价格为 109 元。每个 30 天周期提供 80 GB，全年额度不会一次性发放。</p></details>
+        <details><summary>不限时流量包用完会自动补充吗？</summary><p>不会。一次性流量包按实际用量扣减，无固定到期日，用完需要重新购买。不限时仅指流量使用期限，不代表无限流量或永久运营承诺。</p></details>
+        <details><summary>哪些套餐可以季付、半年付或年付？</summary><p>白银纪元、黄金序列、铂金至臻和钻石穹顶均支持月付、季付、半年付和年付。星耀风暴仅年付，王者定制版仅月付。不同周期的应付总额以结算页为准。</p></details>
+        <details><summary>节点标注的 1× 计费是什么意思？</summary><p>在 1× 节点上，系统统计到的 1 GB 流量会扣除套餐中的 1 GB。倍率表示流量扣减规则，与连接速度无关。</p></details>
+        <details><summary>团队使用，钻石穹顶和王者定制版有什么区别？</summary><p>钻石穹顶每月提供 1,600 GB，适合团队传输大量文件。王者定制版每月提供 500 GB，配备独立带宽，更适合多项业务并发的团队。</p></details>
+      </section>
+      <section id="client">
+        <h2>客户端与设备</h2>
+        <details><summary>在哪里下载客户端？</summary><p>前往<a href="index.html#downloads">客户端下载</a>选择系统。Windows 和 macOS 提供 ZIP 压缩包，Android 提供 APK 文件，iOS 通过美区 App Store 获取 Nextin。具体步骤请看<a href="#guide">新手指南</a>。</p></details>
+        <details><summary>可以用 Clash、OpenClash 或 Shadowrocket 吗？</summary><p>可以。隐形人支持所有第三方代理客户端，包括 Clash、OpenClash 和 Shadowrocket，也支持在软路由上使用。将订阅导入你常用的客户端，更新节点列表后即可选择节点连接。</p></details>
+        <details><summary>手机和电脑可以同时使用吗？</summary><p>周期套餐不限制同时在线设备数。一次性小流量、标准流量包、精英流量包分别支持 1、2、3 台设备同时在线，订阅前请核对所选套餐的设备规则。</p></details>
+        <details><summary>安装后看不到节点，怎么办？</summary><p>先检查登录的账号、套餐有效期和剩余流量，再按官方教程刷新订阅。若列表仍为空，请记录设备系统、客户端版本及错误提示，联系官方客服。</p></details>
+        <details><summary>更换设备后怎么继续使用？</summary><p>在新设备上登录官方客户端，或在常用的第三方代理客户端中导入原订阅。若已达到套餐允许的同时在线设备数，请先断开旧设备上的连接。</p></details>
+      </section>
+      <section id="network">
+        <h2>线路与节点</h2>
+        <details><summary>隐形人采用什么线路？</summary><p>核心网络采用 IEPL 国际以太网专线，旨在减少公网路由波动和拥塞的影响。星耀风暴使用 IPLC 专线，具体线路请参照各套餐说明。</p></details>
+        <details><summary>有哪些国家和地区可选？</summary><p>约 60 个节点覆盖亚洲、欧洲、北美洲和南美洲的 15 个国家和地区。可在<a href="nodes.html">全球节点</a>查看分布，当前可选节点以客户端列表为准。</p></details>
+        <details><summary>日常浏览或远程会议，怎么选节点？</summary><p>先试距离较近的地区，例如中国香港、日本或新加坡。用同一网络分别测试延迟和连续播放表现，开会前选连接稳定的节点。</p></details>
+        <details><summary>连接失败，先排查什么？</summary><p>断开客户端，确认本地网络能正常访问网页。检查套餐和流量，刷新节点列表，再尝试另一个地区。如果多个节点均失败，请保留报错信息并联系官方客服。</p></details>
+        <details><summary>为什么晚高峰有时会变慢？</summary><p>本地 Wi-Fi、运营商线路、节点负载和设备性能都会影响速度。可在同一时段切换节点和本地网络，比较延迟、丢包和下载速度。</p></details>
+        <details><summary>不限速意味着能达到标注的峰值吗？</summary><p>不限速指套餐没有额外的固定速率上限。单节点峰值是线路指标，实际速度还受到本地带宽、设备性能及同时在线人数的影响。</p></details>
+      </section>
+      <section id="apps">
+        <h2>影音与 AI</h2>
+        <details><summary>支持 Netflix、YouTube 和 Disney+ 吗？</summary><p>支持这些平台的网络访问。不同节点的可用情况可能不同，可观看内容还取决于平台规则和你的会员权益。</p></details>
+        <details><summary>可以使用 ChatGPT 吗？</summary><p>支持 ChatGPT 访问，可用于问答、编程和资料整理。实际可用性取决于所选节点、网络环境和平台的账号要求。</p></details>
+        <details><summary>订阅套餐包含流媒体或 AI 平台会员吗？</summary><p>套餐提供网络连接服务。需要付费的内容和功能仍需通过对应平台的账号和会员权益使用。</p></details>
+        <details><summary>网页正常，视频却频繁缓冲怎么办？</summary><p>先降低画质，暂停其他大文件下载，再对比不同节点的连续播放表现。如果只有一个平台出现问题，请记录平台名称、节点和发生时间，便于排查。</p></details>
+      </section>
+      <section id="bonus">
+        <h2>优惠与积分</h2>
+        <details><summary>长期优惠码是什么？还有八折吗？</summary><p>永久九折优惠码为 <strong>yxr888</strong>，结算时输入并确认已减免 10%。例如白银纪元月付 24 元，九折为 21.60 元。八折是历史活动，实际优惠金额以结算页为准。</p></details>
+        <details><summary>节日优惠可以叠加使用吗？</summary><p>双十一、情人节等活动的适用套餐、期限和叠加规则可能不同。付款前请核对当期公告和结算金额。</p></details>
+        <details><summary>怎样获得 Telegram 社区积分？</summary><p>在<a href="{{tg}}" target="_blank" rel="noopener noreferrer">官方 Telegram 群 ↗</a>发言，每日最多获得 1 积分。在群内通过机器人领取专属邀请码，每成功邀请一名符合条件的新成员可再得 1 积分，邀请积分暂无累计上限。</p></details>
+        <details><summary>多少积分可以兑换一次抽奖？</summary><p>每 8 积分可兑换 1 次纪元秘宝幸运转盘抽奖机会。部分官方活动也会发放抽奖机会。前往<a href="benefits.html">会员福利</a>了解兑换规则。</p></details>
+        <details><summary>在哪里参与纪元秘宝幸运转盘？</summary><p>登录<a href="{{reward}}" target="_blank" rel="noopener noreferrer">隐形人幸运空间 ↗</a>，查看可用次数并参与抽奖。奖品、概率、领取条件和有效期请查看当期活动说明，抽奖不保证获得指定奖品。</p></details>
+      </section>
+      <section id="support">
+        <h2>账号与售后</h2>
+        <details><summary>无法注册或登录，如何处理？</summary><p>请从<a href="{{official}}" target="_blank" rel="noopener noreferrer">官方导航 ↗</a>重新进入账号页面，核对登录方式和账号信息。若仍无法进入，请向客服提供发生时间和脱敏后的错误提示。</p></details>
+        <details><summary>付款后套餐还没有生效，怎么办？</summary><p>先确认支付结果、订单状态及当前登录账号。若已扣款但权益未更新，请保留订单号和付款时间，联系官方客服核对，避免重复付款。如需退款，请向客服确认订单适用的退款条件和处理流程。</p></details>
+        <details><summary>联系官方客服需要提供哪些信息？</summary><p>通过<a href="{{support}}" target="_blank" rel="noopener noreferrer">客服入口 ↗</a>反馈连接问题时，请附上设备系统、节点、运营商和报错时间。请勿公开账号、订单、订阅链接、密码或验证码。</p></details>
+        <details><summary>线路维护后会有补偿吗？</summary><p>历史上部分异常事件曾补发 5、10 或 20 GB 流量，或延长 3 天、7 天有效期。是否补偿、适用范围和领取方式以对应事件的官方公告为准。</p></details>
+      </section>
+    </div>
+  </div>
+</div>
+
