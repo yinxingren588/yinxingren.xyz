@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yinxingren588.github.io/yinxingren.xyz/sitemap.xml
